@@ -1,0 +1,2 @@
+APScheduler>=3.11,<4
+gspread>=6.2,<7
